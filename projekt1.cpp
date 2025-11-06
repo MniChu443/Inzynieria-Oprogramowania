@@ -22,6 +22,14 @@ int main() {
         cout << "Podaj numer czynnosci, ktora chcesz wykonac" << endl;
         cout << "0. Wyjscie" << endl;
         cin >> wyjscie;
+	if (wyjscie == 1){
+		int n;
+		cout<<"Podaj liczbe dla ktorej chcesz policzyc silnie"<<endl;
+		cin >> n;
+		silnia_iteracyjnie(a);
+	}
+
+
     } while(wyjscie != 0);
     return 0;
 }
